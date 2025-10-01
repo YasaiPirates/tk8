@@ -1,0 +1,19 @@
+{
+  "items": [
+    {
+      "battle_at": 1757329008,
+      "battle_id": "d36e74ff81ee437e94bc3495519b6735",
+      "battle_type": 2,
+      "is_win": 1,
+      "my_name": "Creba",
+      "my_chara": 28,
+      "enemy_name": "Nelleys",
+      "enemy_chara": 38
+    }
+  ],
+  "count": 120,
+  "status": {
+    "job_status": "running",
+    "updated_at": 1694592000
+  }
+}

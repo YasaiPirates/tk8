@@ -1,0 +1,43 @@
+{
+  "result": "ok",
+  "pid": "4tABHny8DeGr",
+  "ban_info": {
+    "is_banned": true,
+    "ban_reason": "지역위장 (VPN 사용으로 한국 서버 접속)",
+    "banned_at": 1757329008,
+    "admin_memo": ""
+  },
+  "current_ranks": [
+    {
+      "chara_id": 28,
+      "rank": 30,
+      "wins": 156,
+      "losses": 89
+    },
+    {
+      "chara_id": 15,
+      "rank": 27,
+      "wins": 134,
+      "losses": 76
+    },
+    {
+      "chara_id": 6,
+      "rank": 26,
+      "wins": 98,
+      "losses": 67
+    },
+    {
+      "chara_id": 8,
+      "rank": 25,
+      "wins": 87,
+      "losses": 73
+    },
+    {
+      "chara_id": 12,
+      "rank": 24,
+      "wins": 76,
+      "losses": 84
+    }
+  ],
+  "queued": false
+}

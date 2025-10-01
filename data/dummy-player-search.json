@@ -1,0 +1,57 @@
+[
+  {
+    "Max_rank": 30,
+    "battle_at": 1757331200,
+    "lang": "ko",
+    "name": "Creba",
+    "platform": "steam",
+    "platform_id": "76561198190904911",
+    "polaris_id": "4tABHny8DeGr",
+    "power": 289750,
+    "region_id": 0
+  },
+  {
+    "Max_rank": 28,
+    "battle_at": 1757329008,
+    "lang": "ko",
+    "name": "TekkenMaster",
+    "platform": "steam",
+    "platform_id": "76561198123456789",
+    "polaris_id": "5uBCIoz9EfHs",
+    "power": 261645,
+    "region_id": 0
+  },
+  {
+    "Max_rank": 27,
+    "battle_at": 1757325400,
+    "lang": "en",
+    "name": "DragonFist",
+    "platform": "psn",
+    "platform_id": "DragonFist_PSN",
+    "polaris_id": "6vCDJpa0FgIt",
+    "power": 245320,
+    "region_id": 1
+  },
+  {
+    "Max_rank": 26,
+    "battle_at": 1757327600,
+    "lang": "ja",
+    "name": "SamuraiStrike",
+    "platform": "steam",
+    "platform_id": "76561198987654321",
+    "polaris_id": "7wDEKqb1GhJu",
+    "power": 234680,
+    "region_id": 2
+  },
+  {
+    "Max_rank": 25,
+    "battle_at": 1757320800,
+    "lang": "ko",
+    "name": "IronFist김",
+    "platform": "steam",
+    "platform_id": "76561198555666777",
+    "polaris_id": "8xEFLrc2HiKv",
+    "power": 198450,
+    "region_id": 0
+  }
+]
